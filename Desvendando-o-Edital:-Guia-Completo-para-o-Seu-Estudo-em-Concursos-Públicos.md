@@ -1,4 +1,6 @@
-O edital é a bússola que norteia a jornada de qualquer concurseiro. Compreendê-lo em sua totalidade é o primeiro passo para a tão desejada aprovação. 
+O edital é a bússola que norteia a jornada de qualquer concurseiro. Compreendê-lo em sua totalidade é o primeiro passo para a tão desejada aprovação.
+
+
 <a href="https://registroprofissionalbrasil.com/"><img class="alignnone size-medium" src="https://registroprofissionalbrasil.com/wp-content/uploads/2021/07/ed-background-1.jpg" alt="comprar diploma" width="300" height="200" /></a>
 
 # 1. Aprofundando-se na Estrutura do Edital:
@@ -16,6 +18,7 @@ O edital é a bússola que norteia a jornada de qualquer concurseiro. Compreend�
 ● Elaboração de um plano de estudos: defina metas realistas e organize seu tempo.
 
 # 3. Decifrando as Nuances das Provas:
+
 
 <a href="https://compradiplomaoriginal.com/"><img src="https://compradiplomaoriginal.com/wp-content/uploads/2023/08/tudo-sobre-pedagogia-1200x600-1.jpg" width="300" height="200" alt="compra diploma original" class="alignnone size-medium" /></a>
 
